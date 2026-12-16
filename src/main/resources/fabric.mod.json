@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "siam",
+  "version": "${version}",
+  "name": "Siamese Twins",
+  "description": "Two players are linked together. Every 5 minutes the link changes: rubber band, living cannonball, voodoo doll, friend remote, angry sapling and 14 more. One is the Punisher, the other the Victim, and the roles swap. For 2 players. Russian and English are both built in.",
+  "authors": ["sodo206"],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.siam.Siam"],
+    "client": ["ru.siam.client.SiamClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": ["siam.mixins.json"],
+  "icon": "assets/siam/icon.png",
+  "suggests": {"upgrader": "*"}
+}
